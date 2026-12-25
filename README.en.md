@@ -31,10 +31,16 @@ Open them with `./build.sh prefs` or from the Extensions app.
   in any order, or is not shown. Notifications and calendar that are not
   shown stay in the clock menu; without the “Now Playing” card, players
   stay in the notification list.
-- With one column, the panel scrolls when it does not fit on the screen
+- The panel scrolls when it does not fit on the screen
+
+**“Now Playing” card**
+- Progress bar with the elapsed time and the length; drag it to seek, if
+  the player allows it
+- Long titles are cut and do not widen the panel
 
 **Panel**
 - Events, world clocks and weather below the calendar (each on/off)
+- “Today” button above the calendar when another day or month is selected
 - “Notifications” title above the list (on/off)
 - Hide the unread dot next to the clock
 - Date format of the large clock
@@ -141,6 +147,7 @@ prefs.js             preferences window (libadwaita)
 lib/unifiedPanel.js  moves GNOME's widgets into the Quick Settings popup
 lib/layout.js        blocks, presets and settings migration (shared with prefs.js)
 lib/mediaCard.js     “Now Playing” card
+lib/mediaProgress.js progress bar of the track
 lib/clockHeader.js   large clock and date
 lib/clockFormatter.js custom top bar clock
 lib/format.js        date helpers shared with prefs.js
@@ -159,7 +166,7 @@ layout (`layout` key, see `lib/layout.js`), and puts them back when disabled. Th
 Bluetooth, sound, notifications, etc. behaving exactly like stock GNOME and
 keeps this code small.
 
-It relies on a few private GNOME Shell fields, all used in
+It relies on a few private GNOME Shell fields, most used in
 `lib/unifiedPanel.js`. When a new GNOME version comes out, check these first:
 
 - `Main.panel.statusArea.quickSettings.menu`: `_grid`, `_overlay`, `_boxPointer`
@@ -167,6 +174,8 @@ It relies on a few private GNOME Shell fields, all used in
   `_eventsItem`, `_clocksItem`, `_weatherItem`, `_indicator`, `_clockDisplay`, `_clock`
 - `_messageList._messageView`: `_mediaSource`, `_playerToMessage`,
   `_removePlayer()`, `_setupMpris()`
+- `_date` (date button): `_dayLabel`
+- `MprisPlayer`: `_playerProxy` (in `lib/mediaProgress.js`)
 
 Guidelines:
 - Plain modern JavaScript (ES modules), following the GNOME Shell code style.

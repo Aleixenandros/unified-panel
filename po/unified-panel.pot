@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: unified-panel@aleixenandros.me\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-05 10:12+0100\n"
+"POT-Creation-Date: 2026-11-05 16:13+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -73,7 +73,7 @@ msgstr ""
 msgid "Network, sound, brightness, power…"
 msgstr ""
 
-#: prefs.js:52 prefs.js:322 lib/unifiedPanel.js:239
+#: prefs.js:52 prefs.js:322 lib/unifiedPanel.js:251
 msgid "Notifications"
 msgstr ""
 
@@ -310,26 +310,34 @@ msgstr ""
 msgid "Controls only"
 msgstr ""
 
-#: lib/mediaCard.js:57
+#: lib/mediaCard.js:68
 msgid "Open media player"
 msgstr ""
 
-#: lib/mediaCard.js:89
+#: lib/mediaCard.js:100
 msgid "Switch media player"
 msgstr ""
 
-#: lib/mediaCard.js:101
+#: lib/mediaCard.js:115
 msgid "Previous track"
 msgstr ""
 
-#: lib/mediaCard.js:103
+#: lib/mediaCard.js:117
 msgid "Play or pause"
 msgstr ""
 
-#: lib/mediaCard.js:106
+#: lib/mediaCard.js:120
 msgid "Next track"
 msgstr ""
 
-#: lib/mediaCard.js:181
+#: lib/mediaCard.js:196
 msgid "Unknown title"
+msgstr ""
+
+#: lib/mediaProgress.js:50
+msgid "Track position"
+msgstr ""
+
+#: lib/unifiedPanel.js:304
+msgid "Today"
 msgstr ""

@@ -4,7 +4,7 @@
  * dark shell themes.
  */
 
-.unified-panel-root {
+.unified-panel-columns {
   spacing: 18px;
 }
 
@@ -64,6 +64,15 @@
   border-color: rgba(127, 127, 127, 0.25);
 }
 
+.unified-panel-today-pill {
+  font-size: 0.9em;
+  font-weight: bold;
+  color: -st-accent-fg-color;
+  background-color: -st-accent-color;
+  border-radius: 999px;
+  padding: 0 10px;
+}
+
 .unified-panel-header {
   padding: 0 6px;
 }
@@ -82,6 +91,7 @@
   border-radius: 24px;
   padding: 12px;
   spacing: 6px;
+  min-width: 22em;
 }
 
 .unified-panel-media-top {
@@ -124,6 +134,21 @@
 
 .unified-panel-media-artist {
   font-size: 0.9em;
+}
+
+.unified-panel-media-progress {
+  spacing: 9px;
+  padding: 3px 0;
+}
+
+.unified-panel-media-time {
+  font-size: 0.8em;
+  font-feature-settings: "tnum";
+}
+
+/* Only shows the position when the player cannot seek */
+.unified-panel-media-progress .slider:insensitive {
+  -slider-handle-radius: 0;
 }
 
 .unified-panel-media-controls {

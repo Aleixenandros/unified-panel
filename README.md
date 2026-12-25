@@ -34,10 +34,16 @@ Se abren con `./build.sh prefs` o desde la aplicación Extensiones.
   Las notificaciones y el calendario que no se muestran siguen en el menú
   del reloj; sin la tarjeta «Reproduciendo», los reproductores siguen en
   la lista de notificaciones.
-- Con una columna, el panel se desplaza si no cabe en la pantalla
+- El panel se desplaza si no cabe en la pantalla
+
+**Tarjeta «Reproduciendo»**
+- Barra de progreso con el tiempo transcurrido y la duración; arrástrala
+  para moverte por la pista, si el reproductor lo permite
+- Los títulos largos se recortan y no ensanchan el panel
 
 **Panel**
 - Eventos, relojes del mundo y tiempo bajo el calendario (cada uno sí/no)
+- Botón «Hoy» sobre el calendario al elegir otro día o mes
 - Título «Notificaciones» encima de la lista (sí/no)
 - Ocultar el punto de notificaciones sin leer junto al reloj
 - Formato de la fecha del reloj grande
@@ -145,6 +151,7 @@ prefs.js              ventana de preferencias (libadwaita)
 lib/unifiedPanel.js   mueve los widgets de GNOME al panel de ajustes rápidos
 lib/layout.js         bloques, diseños predefinidos y migración de opciones (compartido con prefs.js)
 lib/mediaCard.js      tarjeta «Reproduciendo»
+lib/mediaProgress.js  barra de progreso de la pista
 lib/clockHeader.js    reloj grande y fecha
 lib/clockFormatter.js reloj personalizado de la barra
 lib/format.js         utilidades de fecha compartidas con prefs.js
@@ -164,7 +171,7 @@ rápidos originales a la disposición elegida (clave `layout`, ver
 notificaciones, etc. se comportan exactamente como en GNOME y el código se
 mantiene pequeño.
 
-Depende de algunos campos privados de GNOME Shell, todos usados en
+Depende de algunos campos privados de GNOME Shell, casi todos usados en
 `lib/unifiedPanel.js`. Cuando salga una nueva versión de GNOME, revisa
 estos primero:
 
@@ -173,6 +180,8 @@ estos primero:
   `_eventsItem`, `_clocksItem`, `_weatherItem`, `_indicator`, `_clockDisplay`, `_clock`
 - `_messageList._messageView`: `_mediaSource`, `_playerToMessage`,
   `_removePlayer()`, `_setupMpris()`
+- `_date` (botón de la fecha): `_dayLabel`
+- `MprisPlayer`: `_playerProxy` (en `lib/mediaProgress.js`)
 
 Pautas:
 - JavaScript moderno sin compilar (módulos ES), siguiendo el estilo de código
