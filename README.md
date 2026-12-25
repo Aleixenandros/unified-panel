@@ -18,6 +18,12 @@ barra, inspirado en la idea de *Date Menu Formatter*.
 
 Compatible con **GNOME Shell 51**. Funciona con Dash to Panel.
 
+## Capturas
+
+| Dos columnas | Una columna | Preferencias |
+|---|---|---|
+| ![Panel con dos columnas: notificaciones y calendario a la izquierda, reloj, reproductor y ajustes rápidos a la derecha](screenshots/es/two-columns.png) | ![Panel con una columna y el botón «Hoy» sobre el calendario](screenshots/es/one-column.png) | ![Ventana de preferencias con la disposición de los bloques](screenshots/es/preferences.png) |
+
 ## Opciones
 
 Se abren con `./build.sh prefs` o desde la aplicación Extensiones.
@@ -157,6 +163,7 @@ lib/clockFormatter.js reloj personalizado de la barra
 lib/format.js         utilidades de fecha compartidas con prefs.js
 schemas/              esquema GSettings (todas las opciones)
 po/                   traducciones (es)
+screenshots/          capturas de los README (no van en el .zip)
 stylesheet.css        estilos, compatibles con tema claro y oscuro
 build.sh              compilar, instalar, traducir (lo usa también el Makefile)
 .github/workflows/    publicación automática de versiones

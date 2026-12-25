@@ -17,6 +17,12 @@ by the idea of *Date Menu Formatter*.
 
 Supported: **GNOME Shell 51**. Works with Dash to Panel.
 
+## Screenshots
+
+| Two columns | One column | Preferences |
+|---|---|---|
+| ![Panel with two columns: notifications and calendar on the left, clock, player and quick settings on the right](screenshots/en/two-columns.png) | ![Panel with one column and the “Today” button above the calendar](screenshots/en/one-column.png) | ![Preferences window with the layout of the blocks](screenshots/en/preferences.png) |
+
 ## Options
 
 Open them with `./build.sh prefs` or from the Extensions app.
@@ -153,6 +159,7 @@ lib/clockFormatter.js custom top bar clock
 lib/format.js        date helpers shared with prefs.js
 schemas/             GSettings schema (all options)
 po/                  translations (es)
+screenshots/         README screenshots (not in the zip)
 stylesheet.css       styles, light and dark theme friendly
 build.sh             build, install, translations (also used by the Makefile)
 .github/workflows/   automatic release publishing
